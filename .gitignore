@@ -1,0 +1,6 @@
+venv/
+.env
+.rasa/
+models/
+__pycache__/
+*.py[cod]
